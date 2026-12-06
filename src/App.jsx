@@ -160,7 +160,7 @@ function About() {
         <Reveal className="md:col-span-3 space-y-5 text-lg text-mute leading-relaxed">
           <p>I’m a Bachelor of Computer Applications student (graduating 2027) who got hooked on turning ideas into things people can actually click on.</p>
           <p>I enjoy frontend development, building useful web apps, and exploring how AI-powered tools can change the way we write software. I’m not an expert — I’m learning in public, one project at a time.</p>
-          <Pixel className="w-28 mt-6" />
+          <img src="/profile.jpg" alt="Portrait of Aayush Vengurlekar" width="224" height="224" loading="lazy" className="mt-6 h-56 w-56 rounded-2xl border border-line object-cover object-top ring-1 ring-lime/30" />
         </Reveal>
         <Reveal className="md:col-span-2" delay={.15}>
           <motion.div whileHover={{ y: -6 }} className="rounded-2xl border border-line bg-panel p-6">
