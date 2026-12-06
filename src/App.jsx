@@ -1,7 +1,7 @@
 import { useEffect, useState, useRef } from 'react'
 import { motion, AnimatePresence, useReducedMotion, useMotionValue, useSpring, useScroll } from 'motion/react'
 import { Github, Linkedin, Mail, ArrowUpRight, ExternalLink, Coffee, ChevronDown } from 'lucide-react'
-import { profile, focus, stack, projects, experience, exploring } from './data'
+import { profile, focus, stack, projects, experience} from './data'
 
 const NAV = ['Home', 'About', 'Projects', 'Experience', 'Contact']
 const fade = { hidden: { opacity: 0, y: 28 }, show: { opacity: 1, y: 0, transition: { duration: .7, ease: [.22, 1, .36, 1] } } }
@@ -305,18 +305,5 @@ function Footer() {
   )
 }
 
-export default function App() {
-  const [ready, setReady] = useState(false)
-  useEffect(() => { const t = setTimeout(() => setReady(true), 900); return () => clearTimeout(t) }, [])
-  return (
-    <>
-      <Loader done={ready} />
-      <CursorGlow />
-      <Nav />
-      <main className="relative z-10">
-        <Hero /><About /><Stack /><Projects /><Experience /><Exploring /><Contact />
-      </main>
-      <Footer />
-    </>
-  )
-}
+
+
