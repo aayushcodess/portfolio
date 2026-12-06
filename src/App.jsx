@@ -120,7 +120,7 @@ function Terminal() {
 
 const TECH = ['</>', 'JS', 'Py', '{ }', 'Java']
 function Hero() {
-  const words = 'Hey, I’m Aayush.'.split(' ')
+  const words = 'Hey, I’m Aayush Vengurlekar.'.split(' ')
   return (
     <section id="home" className="relative mx-auto max-w-6xl px-6 pt-36 pb-24 md:pt-44 min-h-screen">
       <div className="grid-bg absolute inset-0 -z-10" />
