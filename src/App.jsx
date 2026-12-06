@@ -305,5 +305,19 @@ function Footer() {
   )
 }
 
-
+export default function App() {
+  const [ready, setReady] = useState(false)
+  useEffect(() => { const t = setTimeout(() => setReady(true), 900); return () => clearTimeout(t) }, [])
+  return (
+    <>
+      <Loader done={ready} />
+      <CursorGlow />
+      <Nav />
+      <main className="relative z-10">
+        <Hero /><About /><Stack /><Projects /><Experience /><Contact />
+      </main>
+      <Footer />
+    </>
+  )
+}
 
