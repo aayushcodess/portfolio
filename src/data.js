@@ -20,7 +20,7 @@ export const stack = [
 export const projects = [
   { name: 'AI Resume Analyzer', desc: 'An AI-powered application designed to analyze resumes and provide useful feedback.', tech: [], github: 'https://github.com/aayushcodess/ai-resume-analyzer', demo: null, image: null },
   { name: 'TaskFlow AI', desc: 'A task management application with an AI-focused development approach.', tech: [], github: 'https://github.com/aayushcodess/taskflow-ai', demo: null, image: null },
-  { name: 'Frontend AI Capstone', desc: 'A frontend development project completed as part of my AI engineering internship journey.', tech: [], github: 'https://github.com/aayushcodess/frontend-ai-capstone', demo: null, image: null },
+  { name: 'SLOWBREW', desc: 'A frontend development project completed as part of my AI engineering internship journey.', tech: [], github: 'https://github.com/aayushcodess/slowbrew', demo: slowbrew-neon.vercel.app, image: null },
   // Add more: { name, desc, tech: ['React'], github: 'url', demo: 'url', image: '/shot.png' }
 ]
 export const experience = [
