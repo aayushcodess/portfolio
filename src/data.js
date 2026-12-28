@@ -18,7 +18,7 @@ export const stack = [
   { group: 'AI Tools', items: ['Claude', 'Cursor'] },
 ]
 export const projects = [
-  { name: 'CHRONOS', desc: 'CHRONOS transforms every moment into a statement of elegance. More than a watch, its a symbol of timeless craftsmanship.', tech: 'React · Three.js · React Three Fiber · GSAP · Tailwind CSS', github: 'https://github.com/aayushcodess/chronos', demo: 'https://chronos-six-self.vercel.app', image: 'chronos_fit_placeholder.png' },
+  { name: 'CHRONOS', desc: 'CHRONOS transforms every moment into a statement of elegance. More than a watch, its a symbol of timeless craftsmanship.', tech: ['React · Three.js · React Three Fiber · GSAP · Tailwind CSS'], github: 'https://github.com/aayushcodess/chronos', demo: 'https://chronos-six-self.vercel.app', image: 'chronos_fit_placeholder.png' },
   { name: 'TaskFlow AI', desc: 'A task management application with an AI-focused development approach.', tech: [], github: 'https://github.com/aayushcodess/taskflow-ai', demo: null, image: null },
   { name: 'SLOWBREW', desc: 'SLOWBREW is a concept cold brew brand brought to life with real-time 3D and scroll animation.', tech: [], github: 'https://github.com/aayushcodess/slowbrew', demo: 'https://slowbrew-neon.vercel.app', image: '/slowbrew.png'},
   // Add more: { name, desc, tech: ['React'], github: 'url', demo: 'url', image: '/shot.png' }
