@@ -18,7 +18,7 @@ export const stack = [
   { group: 'AI Tools', items: ['Claude', 'Cursor'] },
 ]
 export const projects = [
-  { name: 'AI Resume Analyzer', desc: 'An AI-powered application designed to analyze resumes and provide useful feedback.', tech: [], github: 'https://github.com/aayushcodess/ai-resume-analyzer', demo: null, image: null },
+  { name: 'CHRONOS', desc: 'CHRONOS transforms every moment into a statement of elegance. More than a watch, its a symbol of timeless craftsmanship.', tech: [], github: 'https://github.com/aayushcodess/ai-resume-analyzer', demo: 'https://chronos-six-self.vercel.app', image: null },
   { name: 'TaskFlow AI', desc: 'A task management application with an AI-focused development approach.', tech: [], github: 'https://github.com/aayushcodess/taskflow-ai', demo: null, image: null },
   { name: 'SLOWBREW', desc: 'SLOWBREW is a concept cold brew brand brought to life with real-time 3D and scroll animation.', tech: [], github: 'https://github.com/aayushcodess/slowbrew', demo: 'https://slowbrew-neon.vercel.app', image: '/slowbrew.png'},
   // Add more: { name, desc, tech: ['React'], github: 'url', demo: 'url', image: '/shot.png' }
