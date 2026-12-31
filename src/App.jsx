@@ -1,9 +1,9 @@
 import { useEffect, useState, useRef } from 'react'
 import { motion, AnimatePresence, useReducedMotion, useMotionValue, useSpring, useScroll } from 'motion/react'
 import { Github, Linkedin, Mail, ArrowUpRight, ExternalLink, Coffee, ChevronDown } from 'lucide-react'
-import { profile, focus, stack, projects, experience} from './data'
+import { profile, focus, stack, projects, experience, education} from './data'
 
-const NAV = ['Home', 'About', 'Projects', 'Experience', 'Contact']
+const NAV = ['Home', 'About', 'Education', 'Projects', 'Experience', 'Contact']
 const fade = { hidden: { opacity: 0, y: 28 }, show: { opacity: 1, y: 0, transition: { duration: .7, ease: [.22, 1, .36, 1] } } }
 
 function Reveal({ children, className = '', delay = 0 }) {
