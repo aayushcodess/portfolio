@@ -19,7 +19,7 @@ export const stack = [
 ]
 export const projects = [
   { name: 'CHRONOS', desc: 'CHRONOS transforms every moment into a statement of elegance. More than a watch, its a symbol of timeless craftsmanship.', tech: ['React · Three.js · React Three Fiber · GSAP · Tailwind CSS'], github: 'https://github.com/aayushcodess/chronos', demo: 'https://chronos-six-self.vercel.app', image: 'chronos_fit_placeholder.png' },
-  { name: 'TaskFlow AI', desc: 'A task management application with an AI-focused development approach.', tech: [], github: 'https://github.com/aayushcodess/taskflow-ai', demo: null, image: null },
+  { name: 'VOLT', desc: 'An immersive 3D electric car configurator featuring cinematic visuals, interactive car customization, and smooth animations.', tech: ['React.js · JavaScript · Three.js · React Three Fiber · Vite · HTML5 · CSS3'], github: 'https://github.com/aayushcodess/volt-ev-configurator', demo: 'https://volt-ev-configurator-olive.vercel.app', image: null },
   { name: 'SLOWBREW', desc: 'SLOWBREW is a concept cold brew brand brought to life with real-time 3D and scroll animation.', tech: ['React · Three.js · React Three Fiber · GSAP · Lenis · Framer Motion'], github: 'https://github.com/aayushcodess/slowbrew', demo: 'https://slowbrew-neon.vercel.app', image: '/slowbrew.png'},
   // Add more: { name, desc, tech: ['React'], github: 'url', demo: 'url', image: '/shot.png' }
 ]
