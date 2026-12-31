@@ -172,7 +172,25 @@ function About() {
     </Section>
   )
 }
-
+function Education() {
+  return (
+    <Section id="education">
+      <Heading k="education">Where I’ve studied.</Heading>
+      <ol className="relative ml-3 border-l border-line space-y-10">
+        {education.map(e => (
+          <li key={e.degree} className="relative pl-8">
+            <span className="absolute -left-[5px] top-2 h-2.5 w-2.5 rounded-full bg-lime" />
+            <Reveal>
+              <p className="font-mono text-xs text-lime">{e.meta}</p>
+              <h3 className="mt-1 text-xl font-bold">{e.degree}</h3>
+              <p className="mt-2 text-mute">{e.school}</p>
+            </Reveal>
+          </li>
+        ))}
+      </ol>
+    </Section>
+  )
+}
 function TechCard({ name, i }) {
   const rx = useMotionValue(0), ry = useMotionValue(0)
   const srx = useSpring(rx, { stiffness: 200, damping: 20 }), sry = useSpring(ry, { stiffness: 200, damping: 20 })
@@ -314,7 +332,7 @@ export default function App() {
       <CursorGlow />
       <Nav />
       <main className="relative z-10">
-        <Hero /><About /><Stack /><Projects /><Experience /><Contact />
+        <Hero /><About /><Education /><Stack /><Projects /><Experience /><Contact />
       </main>
       <Footer />
     </>
