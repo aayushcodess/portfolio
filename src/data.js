@@ -27,4 +27,8 @@ export const experience = [
   { role: 'Front-End AI Engineering Intern', org: 'FlyRank AI', dates: 'Jul 2026 – Sep 2026', desc: 'This internship gave me valuable hands-on experience at the intersection of frontend engineering and AI-assisted product development, while strengthening my problem-solving, technical, and professional skills.', tech: [], wins: [] },
   { role: 'Frontend Developer Intern', org: 'DevOps Services', dates: 'Apr 2025 - Jun 2025', desc: 'Developed responsive and interactive web pages using React.js, enhancing user engagement, Implemented reusable React components, streamlining the development process for various web pages.', tech: [], wins: [] },
 ]
-
+export const education = [
+  { degree: 'Bachelor of Computer Applications (BCA)', school: 'Somaiya Vidyavihar University', meta: 'Class of 2027' },
+  { degree: 'Higher Secondary (Grade 12)', school: 'Vasant Vihar High School & Junior College', meta: 'Percentage: 80%' },
+  { degree: 'Secondary School Certificate (SSC)', school: 'Maharashtra State Board', meta: 'March 2022' },
+]
